@@ -40,9 +40,11 @@ Development AI:
 ## V0.02-6
 Fractions available:
 Imperium
- ![Image](https://user-images.githubusercontent.com/92640773/230356409-449cb383-806a-45de-940f-0bdd762511eb.png)
+![Image](https://user-images.githubusercontent.com/92640773/230356409-449cb383-806a-45de-940f-0bdd762511eb.png)
+
 Republic 
 ![Image](https://user-images.githubusercontent.com/92640773/230356477-57865d01-3fec-4ac2-9311-28c2e331cdb3.png)
+
 CIS / Separatists
 ![Image](https://user-images.githubusercontent.com/92640773/230356598-a4810ed9-2c2d-47dd-8a1d-257f854c9a9f.png)
 
@@ -58,19 +60,19 @@ if more ships from the same nation-> higher chance to get these ships from the s
 ## 1:
 ![Image](https://user-images.githubusercontent.com/92640773/239767629-36520eb2-dd4a-4c05-bbb7-4a4532cce705.png)
 
-##2:
+## 2:
 ![Image](https://user-images.githubusercontent.com/92640773/239767642-418e1ded-3f3c-4f60-ad3b-b5a6c1ad0baa.png)
 
-##3:
+## 3:
 ![Image](https://user-images.githubusercontent.com/92640773/239767657-692f156c-82e0-46b6-a2f0-0a68e1752716.png)
 
-##4:
+## 4:
 ![Image](https://user-images.githubusercontent.com/92640773/239767670-532fec7a-9857-4ee6-a3f4-c6d386ea5b8a.png)
 
-##5:
+## 5:
 ![Image](https://user-images.githubusercontent.com/92640773/239767689-3d7d0ea2-98a5-46c1-bc34-5b475f047f0a.png)
 
-##6:
+## 6:
 ![Image](https://user-images.githubusercontent.com/92640773/239767702-c1e04008-3ca5-432b-9aa8-9d3239a80bfd.png)
 
 
@@ -80,7 +82,7 @@ if more ships from the same nation-> higher chance to get these ships from the s
 
 ![Image](https://user-images.githubusercontent.com/92640773/239767790-6df0b8b4-641f-4e12-9af5-a0c71e7d2c64.png)
 
-##none:
+## none:
 no
 
 ## boostreloadtime:
