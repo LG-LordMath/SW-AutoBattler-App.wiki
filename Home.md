@@ -38,7 +38,9 @@ Development AI:
 ![Image](https://user-images.githubusercontent.com/92640773/232158281-87ceeb5e-72f7-4383-b6e6-81068e3ea266.png)
 
 ## V0.02-6
+
 Fractions available:
+
 Imperium
 ![Image](https://user-images.githubusercontent.com/92640773/230356409-449cb383-806a-45de-940f-0bdd762511eb.png)
 
@@ -49,6 +51,7 @@ CIS / Separatists
 ![Image](https://user-images.githubusercontent.com/92640773/230356598-a4810ed9-2c2d-47dd-8a1d-257f854c9a9f.png)
 
 ## V0.02-9
+
 - Shop improvement:
 Random new ship from a random faction
 if more ships from the same nation-> higher chance to get these ships from the same nation
