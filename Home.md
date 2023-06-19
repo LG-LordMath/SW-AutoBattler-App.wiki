@@ -59,52 +59,52 @@ if more ships from the same nation-> higher chance to get these ships from the s
 ![Image](https://user-images.githubusercontent.com/92640773/230357727-6830f947-6661-462d-9df3-5294fcb013c0.png)
 
 ## V0.02 - 11
-# Added GameCommanders:
+ Added GameCommanders:
 
-## 1:
+ 1:
 ![Image](https://user-images.githubusercontent.com/92640773/239767629-36520eb2-dd4a-4c05-bbb7-4a4532cce705.png)
 
-## 2:
+ 2:
 ![Image](https://user-images.githubusercontent.com/92640773/239767642-418e1ded-3f3c-4f60-ad3b-b5a6c1ad0baa.png)
 
-## 3:
+ 3:
 ![Image](https://user-images.githubusercontent.com/92640773/239767657-692f156c-82e0-46b6-a2f0-0a68e1752716.png)
 
-## 4:
+ 4:
 ![Image](https://user-images.githubusercontent.com/92640773/239767670-532fec7a-9857-4ee6-a3f4-c6d386ea5b8a.png)
 
-## 5:
+ 5:
 ![Image](https://user-images.githubusercontent.com/92640773/239767689-3d7d0ea2-98a5-46c1-bc34-5b475f047f0a.png)
 
-## 6:
+ 6:
 ![Image](https://user-images.githubusercontent.com/92640773/239767702-c1e04008-3ca5-432b-9aa8-9d3239a80bfd.png)
 
 
 
-# They have passive effects:
+ They have passive effects:
 
 
 ![Image](https://user-images.githubusercontent.com/92640773/239767790-6df0b8b4-641f-4e12-9af5-a0c71e7d2c64.png)
 
-## none:
+ none:
 no
 
-## boostreloadtime:
+ boostreloadtime:
 
 10% boost to friendly ships' rate of fire
 ![Image](https://user-images.githubusercontent.com/92640773/239767871-c7850a02-002d-406b-a4f7-b5e7180fcfaa.png)
 
-## boost effect time:
+ boost effect time:
 
 Boost 10% of own ships in effect rate
 ![Image](https://user-images.githubusercontent.com/92640773/239768351-23399516-25e9-49f9-8117-ee05d9d749dd.png)
 
-## boostincome in RoundEnd:
+ boostincome in RoundEnd:
 
 Boost +2 [R]Credits at the end of the round
 ![Image](https://user-images.githubusercontent.com/92640773/239768544-222aa1c4-b458-4371-91dd-d1a357f3dd51.png)
 
-## boostincomeEnemyshipdestroyed:
+ boostincomeEnemyshipdestroyed:
 
 10% chance to gain an [R]Credit when enemy ship is destroyed
 ![Image](https://user-images.githubusercontent.com/92640773/239768186-9c1cc130-2925-4508-b946-2c7b4cfd6343.png)
