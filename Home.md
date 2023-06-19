@@ -55,6 +55,7 @@ CIS / Separatists
 - Shop improvement:
 Random new ship from a random faction
 if more ships from the same nation-> higher chance to get these ships from the same nation
+
 ![Image](https://user-images.githubusercontent.com/92640773/230357727-6830f947-6661-462d-9df3-5294fcb013c0.png)
 
 ## V0.02 - 11
